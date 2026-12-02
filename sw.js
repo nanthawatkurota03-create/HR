@@ -1,4 +1,4 @@
-const CACHE = 'leave-app-v10';
+const CACHE = 'leave-app-v11';
 const SHELL = ['./', './index.html', './card.html', './hr/index.html', './hr/balance.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', e => {
