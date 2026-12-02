@@ -142,12 +142,16 @@ th.c,td.c{text-align:center}
 .brow2 .sy{padding-bottom:10px;color:var(--muted)}
 @media (max-width:560px){.stats{grid-template-columns:1fr}.brow2{grid-template-columns:1fr 1fr}.brow2 .bn{grid-column:1/-1;padding-bottom:0}}
 
+
+/* Consistent action icons */
+.btn .ico{display:inline-flex;vertical-align:-4px;margin-right:6px}
+.btn .ico svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 </style>
 </head>
 <body>
 <header>
   <h1>ยอดวันลาคงเหลือ</h1>
-  <a href="index.html">กลับหน้า HR</a>
+  <a href="index.html"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></span>กลับหน้า HR</a>
 </header>
 
 <main>
@@ -160,9 +164,9 @@ th.c,td.c{text-align:center}
     <label class="chk" for="showOff"><input id="showOff" type="checkbox"> แสดงพนักงานที่ไม่ใช้งาน</label>
   </div>
   <div class="bar">
-    <button class="btn sm" id="btnSeed" type="button">ตั้งสิทธิ์ให้ทุกคน</button>
-    <button class="btn ghost sm" id="btnCsv" type="button">ส่งออก CSV</button>
-    <button class="btn ghost sm" id="btnReload" type="button">โหลดใหม่</button>
+    <button class="btn sm" id="btnSeed" type="button"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 11a3.5 3.5 0 1 0-1-6.8M17 14.5a4 4 0 0 1 4 4V20"/></svg></span>ตั้งสิทธิ์ให้ทุกคน</button>
+    <button class="btn ghost sm" id="btnCsv" type="button"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17M8 16v-5h3v5M14 16V7h3v9"/></svg></span>ส่งออก CSV</button>
+    <button class="btn ghost sm" id="btnReload" type="button"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>โหลดใหม่</button>
   </div>
   <div class="wrap"><table id="tbl"></table></div>
   <p class="hint2">คงเหลือ = สิทธิ์ทั้งปี − (ใช้ไปจากใบลาที่อนุมัติครบแล้ว + ปรับยอด) · นับตามปีของวันที่เริ่มลา · ลากิจนับ 1 วัน = 8 ชั่วโมง · แก้สิทธิ์ตรง ๆ ในชีต Balances ได้เช่นกัน (1 แถวต่อคนต่อปี ค.ศ.)</p>
@@ -180,7 +184,7 @@ th.c,td.c{text-align:center}
     <div class="derr" id="balErr" role="alert"></div>
     <div class="dact">
       <button class="btn ghost" id="balCancel" type="button">ยกเลิก</button>
-      <button class="btn" id="balSave" type="submit">บันทึก</button>
+      <button class="btn" id="balSave" type="submit"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>บันทึก</button>
     </div>
   </form>
 </dialog>
@@ -200,7 +204,7 @@ th.c,td.c{text-align:center}
     <div class="derr" id="seedErr" role="alert"></div>
     <div class="dact">
       <button class="btn ghost" id="seedCancel" type="button">ยกเลิก</button>
-      <button class="btn" id="seedSave" type="submit">ตั้งสิทธิ์</button>
+      <button class="btn" id="seedSave" type="submit"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span>ตั้งสิทธิ์</button>
     </div>
   </form>
 </dialog>
