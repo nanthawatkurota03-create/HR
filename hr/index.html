@@ -243,6 +243,95 @@ header h1{font-size:19px;letter-spacing:.1px}
   .cards .card { padding: 22px 24px; }
 }
 
+
+
+/* ===== KUROTA HR / Technology dashboard refresh ===== */
+:root{
+  --ink:#152b3b;--muted:#718294;--bg:#f3f6fa;--card:#fff;--line:#e4eaf1;
+  --brand:#1769aa;--brand-d:#10558d;--surface:#fff;--soft:#f2f7fc;
+  --shadow:0 10px 28px rgba(23,55,86,.055);--sidebar-w:258px
+}
+body{background:#f3f6fa;color:var(--ink);font-family:'IBM Plex Sans Thai',system-ui,sans-serif}
+header{background:linear-gradient(110deg,#102b45 0%,#174d76 62%,#167da0 100%);min-height:72px;padding:12px 24px;box-shadow:0 5px 20px rgba(15,45,72,.16)}
+header h1{font-size:18px;font-weight:600;letter-spacing:.15px}
+header .btn.ghost{border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.08);border-radius:9px}
+header .btn.ghost:hover{background:rgba(255,255,255,.18)}
+.hr-layout{min-height:calc(100vh - 72px)}
+.hr-sidebar{width:var(--sidebar-w);flex-basis:var(--sidebar-w);border-right:1px solid #e7edf4;padding:20px 14px;background:#fff;box-shadow:5px 0 24px rgba(24,54,82,.025)}
+.sidebar-brand{padding:8px 10px 20px;margin-bottom:10px;border-color:#edf1f6}
+.brand-mark{width:42px;height:42px;flex-basis:42px;border-radius:13px;background:linear-gradient(145deg,#e7f3ff,#d9eff4);color:#1769aa;box-shadow:inset 0 0 0 1px rgba(23,105,170,.08)}
+.brand-copy strong{font-size:13px;letter-spacing:.08em;color:#203c55}
+.brand-copy span{color:#8493a3}
+.side-label{font-size:10px;letter-spacing:.12em;color:#98a6b5;padding:14px 12px 5px}
+.side-link{min-height:48px;border-radius:11px;color:#53687c;font-size:13px;gap:12px}
+.side-link:hover{background:#f2f7fc;color:#1769aa}
+.side-link.active{background:#eaf4fd;color:#145f9e;box-shadow:inset 3px 0 #2585c8}
+.side-icon{font-size:18px;color:#7890a6}
+.side-link.active .side-icon{color:#1769aa}
+.sidebar-toggle{border-color:#e7edf4;background:#f9fbfd;color:#64798c;border-radius:10px}
+.hr-layout main{padding:28px clamp(18px,3vw,44px);background:#f5f8fb}
+.dashboard-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 22px;padding:2px 0 4px}
+.dashboard-intro .eyebrow{font-size:10px;font-weight:600;letter-spacing:.16em;color:#2581b8;text-transform:uppercase;margin-bottom:5px}
+.dashboard-intro h2{font-size:24px;line-height:1.25;letter-spacing:-.3px;color:#19364f;margin:0 0 5px;font-weight:600}
+.dashboard-intro p{margin:0;color:#7a8b9b;font-size:13px}
+.dashboard-meta{display:flex;align-items:center;gap:8px;color:#728497;font-size:12px;white-space:nowrap;padding:9px 12px;background:#fff;border:1px solid #e7edf4;border-radius:10px;box-shadow:0 3px 12px rgba(23,55,86,.025)}
+.dashboard-meta:before{content:"";width:7px;height:7px;border-radius:50%;background:#22a477;box-shadow:0 0 0 4px #e5f6ef}
+.tabs{margin-bottom:16px;border-bottom:1px solid #e2eaf1;gap:5px}
+.tab{background:transparent;border:0;border-radius:9px 9px 0 0;color:#718294;font-size:13px;padding:11px 18px;position:relative}
+.tab[aria-selected=true]{background:transparent;color:#1769aa;border:0;font-weight:600}
+.tab[aria-selected=true]:after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:#2585c8}
+.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0 0 18px}
+.cards .card{position:relative;min-height:126px;padding:19px 20px 16px;border:1px solid #e6edf4;border-radius:15px;background:linear-gradient(145deg,#fff,#fbfdff);box-shadow:0 5px 18px rgba(25,58,88,.035);overflow:hidden}
+.cards .card:after{content:"";position:absolute;width:86px;height:86px;border-radius:50%;right:-26px;top:-27px;background:#eff6fc}
+.cards .card:nth-child(1):after{background:#fff4df}.cards .card:nth-child(2):after{background:#e8f3ff}.cards .card:nth-child(3):after{background:#e7f7f0}.cards .card:nth-child(4):after{background:#edf1f7}
+.cards .card b{position:relative;z-index:1;font-size:31px;line-height:1.2;font-weight:600;color:#1b3a54;margin:5px 0 8px;font-variant-numeric:tabular-nums}
+.cards .card span{position:relative;z-index:1;font-size:12px;color:#788a9b;font-weight:500}
+.cards .card .stat-icon{position:absolute;right:15px;top:15px;z-index:1;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:rgba(255,255,255,.78);color:#a87925;font-size:16px}
+.cards .card:nth-child(2) .stat-icon{color:#2876b5}.cards .card:nth-child(3) .stat-icon{color:#25865e}.cards .card:nth-child(4) .stat-icon{color:#60758b}
+.bar{padding:15px 16px;border:1px solid #e6edf4;border-radius:14px;background:#fff;box-shadow:0 5px 18px rgba(25,58,88,.03);gap:12px}
+.bar label{font-size:11px;font-weight:600;color:#6f8294;margin-bottom:5px}
+input,select,textarea{border-color:#dce5ed;border-radius:9px;color:#263f55;background:#fff}
+input:focus,select:focus,textarea:focus{border-color:#72aeda;box-shadow:0 0 0 3px rgba(37,133,200,.11)}
+.btn{background:#1769aa;border-radius:9px;font-weight:600;box-shadow:0 2px 5px rgba(23,105,170,.12)}
+.btn:hover{background:#10558d}
+.btn.ghost{background:#fff;color:#42647f;border:1px solid #dce6ee;box-shadow:none}
+.btn.ok{background:#19845c}
+.wrap{border:1px solid #e5ecf3;border-radius:14px;background:#fff;box-shadow:0 5px 18px rgba(25,58,88,.03)}
+.leave-list{gap:12px;padding:12px}
+.leave-card{border-color:#e6edf3;border-radius:13px;box-shadow:0 3px 12px rgba(26,57,85,.035)}
+.leave-compact{padding:14px 16px;gap:14px}
+.leave-compact-label,.leave-label{color:#8494a3;font-size:11px}
+.leave-compact-value{color:#29465f}
+.leave-toggle{border-color:#dce8f1;background:#f5f9fd;color:#1769aa;border-radius:9px}
+.leave-toggle:hover{background:#eaf4fd}
+.leave-head{background:#f7fafd;border-color:#e8eef4}
+.leave-number{color:#1769aa}
+.leave-expanded{border-color:#e8eef4}
+.leave-foot{background:#fbfcfe;border-color:#edf1f5}
+.chip{font-size:11px;padding:4px 9px;font-weight:600}
+.empty{padding:44px 20px;color:#8796a5}
+#login{width:min(410px,calc(100% - 32px));max-width:none;margin:12vh auto;padding:30px;border:1px solid #e4ebf2;border-radius:18px;box-shadow:0 18px 55px rgba(22,55,84,.09);background:linear-gradient(150deg,#fff,#fbfdff)}
+#login h2{font-size:23px;color:#1b3d59;margin-bottom:5px}
+#login p{font-size:13px;color:#7c8d9d}
+#login input{margin-top:8px;height:46px}
+#login .btn{height:45px;margin-top:12px!important}
+#toast{border-radius:11px;box-shadow:0 8px 24px rgba(16,43,69,.2);font-size:13px}
+@media(min-width:851px){.hr-sidebar{top:72px;height:calc(100vh - 72px);min-height:calc(100vh - 72px)}.hr-layout{min-height:calc(100vh - 72px)}.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:850px){header{min-height:64px;padding:9px 12px}.hr-layout main{padding:18px 12px}.dashboard-intro{align-items:flex-start;flex-direction:column;margin-bottom:15px}.dashboard-intro h2{font-size:21px}.dashboard-meta{padding:7px 10px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.cards .card{min-height:106px;padding:14px}.cards .card b{font-size:26px}.cards .card .stat-icon{right:11px;top:11px;width:29px;height:29px}.bar{padding:12px}.hr-sidebar{z-index:40}.hr-backdrop{z-index:39}header{z-index:30}}
+@media(max-width:420px){.dashboard-intro h2{font-size:19px}.dashboard-intro p{font-size:12px}.cards .card{min-height:98px}.cards .card b{font-size:23px}.cards .card span{font-size:11px}.header-title-wrap{gap:7px!important}header h1{font-size:13px}}
+@media(hover:hover) and (pointer:fine){.cards .card{transition:transform .18s ease,box-shadow .18s ease}.cards .card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(25,58,88,.08)}}
+@media(prefers-reduced-motion:reduce){.cards .card{transition:none}}
+
+
+/* Unified HR icon system: recognizable line icons with consistent sizing */
+.side-icon,.stat-icon,.hr-mobile-menu .mobile-icon{display:inline-flex;align-items:center;justify-content:center}
+.side-icon{width:26px;flex:0 0 26px;height:26px;color:#7890a6}
+.side-icon svg,.stat-icon svg,.hr-mobile-menu svg,.sidebar-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.side-link.active .side-icon{color:#1769aa}
+.stat-icon svg{width:19px;height:19px}
+.hr-mobile-menu .mobile-icon{display:inline-flex}
+.hr-mobile-menu svg{width:22px;height:22px;stroke:currentColor;stroke-width:2}
+.sidebar-toggle svg{width:18px;height:18px}
 </style>
 </head>
 <body>
@@ -260,7 +349,7 @@ header h1{font-size:19px;letter-spacing:.1px}
 <div id="app" class="hidden">
   <header>
     <div class="header-title-wrap">
-      <button class="hr-mobile-menu" id="mobileMenuBtn" type="button" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+      <button class="hr-mobile-menu" id="mobileMenuBtn" type="button" aria-label="เปิดเมนู" aria-expanded="false"><span class="mobile-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span></button>
       <h1>ระบบ HR - ใบลาพนักงาน</h1>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -277,30 +366,34 @@ header h1{font-size:19px;letter-spacing:.1px}
       </div>
       <div class="side-label">เมนูหลัก</div>
       <button class="side-link active" id="navLeave" type="button" title="ใบลาพนักงาน">
-        <span class="side-icon" aria-hidden="true">▤</span><span class="side-text">ใบลาพนักงาน</span>
+        <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v6h5M9 13h6M9 17h6"/></svg></span><span class="side-text">ใบลาพนักงาน</span>
       </button>
       <button class="side-link" id="navEmployees" type="button" title="พนักงานและผู้อนุมัติ">
-        <span class="side-icon" aria-hidden="true">♙</span><span class="side-text">พนักงานและผู้อนุมัติ</span>
+        <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 20v-1.5a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.5 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM17 11a3.5 3.5 0 1 0-1-6.8M17 14.5a4 4 0 0 1 4 4V20"/></svg></span><span class="side-text">พนักงานและผู้อนุมัติ</span>
       </button>
       <a class="side-link" href="balance.html" title="ยอดวันลาคงเหลือ">
-        <span class="side-icon" aria-hidden="true">◔</span><span class="side-text">ยอดวันลาคงเหลือ</span>
+        <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h15a2 2 0 0 1 2 2v11H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h13"/><path d="M16 12h5M17 12v.01"/></svg></span><span class="side-text">ยอดวันลาคงเหลือ</span>
       </a>
       <div class="side-label">เพิ่มเติม</div>
       <button class="side-link" type="button" disabled title="เตรียมไว้สำหรับฟังก์ชันในอนาคต">
-        <span class="side-icon" aria-hidden="true">◷</span><span class="side-text">ลงเวลาเข้า-ออกงาน</span><span class="soon">เร็ว ๆ นี้</span>
+        <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="side-text">ลงเวลาเข้า-ออกงาน</span><span class="soon">เร็ว ๆ นี้</span>
       </button>
       <button class="side-link" type="button" disabled title="เตรียมไว้สำหรับฟังก์ชันในอนาคต">
-        <span class="side-icon" aria-hidden="true">▥</span><span class="side-text">รายงาน</span><span class="soon">เร็ว ๆ นี้</span>
+        <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h17M8 16v-5h3v5M14 16V7h3v9"/></svg></span><span class="side-text">รายงาน</span><span class="soon">เร็ว ๆ นี้</span>
       </button>
       <button class="side-link" type="button" disabled title="เตรียมไว้สำหรับฟังก์ชันในอนาคต">
-        <span class="side-icon" aria-hidden="true">⚙</span><span class="side-text">ตั้งค่าระบบ</span><span class="soon">เร็ว ๆ นี้</span>
+        <span class="side-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.5.9L16 21h-3l-.3-2.1a8 8 0 0 1-1.5-.9l-1.7.6-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 1.5-.9L13 7h3l.3 2.1a8 8 0 0 1 1.5.9l1.7-.6 1.4 2.4-1.4 1.1a7 7 0 0 1-.1 2.1z"/></svg></span><span class="side-text">ตั้งค่าระบบ</span><span class="soon">เร็ว ๆ นี้</span>
       </button>
       <div class="sidebar-bottom">
-        <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="ย่อเมนู" title="ย่อ/ขยายเมนู"><span aria-hidden="true">⇤</span><span class="toggle-copy">ย่อเมนู</span></button>
+        <button class="sidebar-toggle" id="sidebarToggle" type="button" aria-label="ย่อเมนู" title="ย่อ/ขยายเมนู"><span aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg></span><span class="toggle-copy">ย่อเมนู</span></button>
       </div>
     </aside>
     <div class="hr-backdrop" id="hrBackdrop"></div>
     <main>
+    <section class="dashboard-intro" aria-label="ภาพรวมระบบ HR">
+      <div><div class="eyebrow">KUROTA · HR CONTROL CENTER</div><h2>ภาพรวมการจัดการบุคลากร</h2><p>ติดตามคำขอลา ตรวจสอบสถานะ และจัดการข้อมูลพนักงานในที่เดียว</p></div>
+      <div class="dashboard-meta" id="todayLabel">ข้อมูลการทำงานประจำวัน</div>
+    </section>
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" id="tabReq" aria-selected="true" type="button">ใบลาทั้งหมด</button>
       <button class="tab" role="tab" id="tabEmp" aria-selected="false" type="button">พนักงานและผู้อนุมัติ</button>
@@ -432,8 +525,9 @@ async function enter() {
     const j = await call('hrList');
     if (!j.ok) { toLogin(j.error === 'auth' ? 'รหัสผ่านไม่ถูกต้อง' : 'เกิดข้อผิดพลาด: ' + j.error); return false; }
     items = j.items; sessionStorage.setItem('hrpass', pass);
-    $('#login').classList.add('hidden'); $('#app').classList.remove('hidden'); renderReq();
-    loadEmps();
+    $('#login').classList.add('hidden'); $('#app').classList.remove('hidden');
+    $('#todayLabel').textContent = 'ข้อมูล ณ ' + new Date().toLocaleDateString('th-TH', { day:'numeric', month:'short', year:'numeric' });
+    renderReq(); loadEmps();
     return true;
   } catch (e) { $('#err').textContent = 'เชื่อมต่อไม่ได้ ตรวจสอบอินเทอร์เน็ตและ API_URL'; return false; }
 }
@@ -478,7 +572,7 @@ $('#sidebarToggle').addEventListener('click', () => {
   const mini = $('#app').classList.toggle('sidebar-mini');
   $('#sidebarToggle').setAttribute('aria-label', mini ? 'ขยายเมนู' : 'ย่อเมนู');
   $('#sidebarToggle').title = mini ? 'ขยายเมนู' : 'ย่อ/ขยายเมนู';
-  $('#sidebarToggle').querySelector('span').textContent = mini ? '⇥' : '⇤';
+  $('#sidebarToggle').querySelector('span').innerHTML = mini ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg>' : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg>';
   $('#sidebarToggle').querySelector('.toggle-copy').textContent = mini ? 'ขยายเมนู' : 'ย่อเมนู';
 });
 window.addEventListener('resize', () => { if (window.innerWidth > 850) closeMobileNav(); });
@@ -508,10 +602,10 @@ function progress(r) {
 }
 function renderReq() {
   const n = c => items.filter(r => cat(r) === c).length;
-  $('#cards').innerHTML = '<div class="card"><b>' + n('flow') + '</b><span>กำลังรออนุมัติ</span></div>' +
-    '<div class="card"><b>' + n('hr') + '</b><span>รอ HR ออกใบลา</span></div>' +
-    '<div class="card"><b>' + n('done') + '</b><span>ออกใบลาแล้ว</span></div>' +
-    '<div class="card"><b>' + items.length + '</b><span>ใบลาทั้งหมด</span></div>';
+  $('#cards').innerHTML = '<div class="card"><div class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b>' + n('flow') + '</b><span>กำลังรออนุมัติ</span></div>' +
+    '<div class="card"><div class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v6h5M9 13h6M9 17h6"/></svg></div><b>' + n('hr') + '</b><span>รอ HR ออกใบลา</span></div>' +
+    '<div class="card"><div class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></div><b>' + n('done') + '</b><span>ออกใบลาแล้ว</span></div>' +
+    '<div class="card"><div class="stat-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v6h5M9 13h6M9 17h6"/></svg></div><b>' + items.length + '</b><span>ใบลาทั้งหมด</span></div>';
   const rows = filtered();
   if (!rows.length) { $('#view').innerHTML = '<div class="empty">ไม่พบใบลาตามตัวกรองที่เลือก</div>'; return; }
   $('#view').innerHTML = '<div class="leave-list">' + rows.map(r => {
