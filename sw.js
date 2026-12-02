@@ -1,5 +1,5 @@
-const CACHE = 'leave-app-v9';
-const SHELL = ['./', './index.html', './card.html', './manifest.json', './icon.svg'];
+const CACHE = 'leave-app-v10';
+const SHELL = ['./', './index.html', './card.html', './hr/index.html', './hr/balance.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -30,7 +30,13 @@ self.addEventListener('fetch', e => {
           caches.open(CACHE).then(c => c.put(req, copy));
           return res;
         })
-        .catch(() => caches.match(req).then(r => r || caches.match('./index.html')))
+        .catch(() => caches.match(req).then(r => {
+          if (r) return r;
+          const path = url.pathname;
+          if (/\/hr\/(?:index\.html)?$/.test(path)) return caches.match('./hr/index.html');
+          if (/\/hr\/balance\.html$/.test(path)) return caches.match('./hr/balance.html');
+          return caches.match('./index.html');
+        }))
     );
     return;
   }
